@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+flask_session/
+static/
+policies/
+.env
+.env.local
+*.pdf
+.DS_Store
+*.log
+.idea/
+.vscode/
+*.swp
+*.swo

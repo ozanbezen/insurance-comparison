@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+
+# Flask
+backend/flask_session/
+backend/static/
+backend/policies/
+instance/
+
+# Node.js
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Environment
+.env
+*.env.local
+
+# Sensitive documents — real policy files, internal business rules
+*.pdf
+*.PDF
+*.xlsx
+*.xls
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: sigorta-dashboard
+    env: python
+    buildCommand: bash build.sh
+    startCommand: cd backend && gunicorn app:app --bind 0.0.0.0:$PORT --workers 2
+    envVars:
+      - key: APP_PASSWORD
+        sync: false
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: NODE_ENV
+        value: production
